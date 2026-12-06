@@ -1,0 +1,9 @@
+langchain
+langchain-core
+langchain-groq
+pydantic
+httpx
+ddgs
+beautifulsoup4
+python-dotenv
+pytest
